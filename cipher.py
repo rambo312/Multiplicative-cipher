@@ -22,8 +22,8 @@ def decrypt(cipher_text, key):
             plain_text += char
     return plain_text
 
-plain_text = "HELLO"
-key = 7
+plain_text = input("Enter plain text: ")
+key = int(input("Enter key: "))
 
 cipher_text = encrypt(plain_text, key)
 print("Encrypted:", cipher_text)
